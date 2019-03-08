@@ -7,5 +7,5 @@ A matemática da ensino médio é bem diferente da matemática de nível superio
 
 **O melhor preditor de sucesso em Cálculo é acertar muitos exercícios do livro**. 
 
-**ASSISTA VÍDEO-AULAS**, **FAÇA **os exercícios do livro. Se errou, estuda mais o tópico e **TENTA DE NOVO**. Se não entendeu, **VAI NA MONITORIA**.
+**ASSISTA VÍDEO-AULAS**, **FAÇA** os exercícios do livro. Se errou, estuda mais o tópico e **TENTA DE NOVO**. Se não entendeu, **VAI NA MONITORIA**.
 Nesse começo, a sua turma toda tem um conhecimento de matemática muito parecido. E mesmo assim, a cada semestre, pelo menos metade reprova Cálculo 1... pense sobre isso
