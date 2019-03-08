@@ -13,7 +13,7 @@ A matemática da ensino médio é bem diferente da matemática de nível superio
 Nesse começo, a sua turma toda tem um conhecimento de matemática muito parecido. E mesmo assim, a cada semestre, pelo menos metade reprova Cálculo 1... pense sobre isso
 
 
-## Qual a matéria mais difícil do primeiro semestre?
+### Qual a matéria mais difícil do primeiro semestre?
 A que você se dedicar menos.
 
 PDS1, Cálculo 1 e GAAl têm altos índices de reprovação. Gaste a maior parte da sua energia nelas.
