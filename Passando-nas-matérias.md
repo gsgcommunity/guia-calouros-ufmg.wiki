@@ -5,5 +5,6 @@ A matemática da ensino médio é bem diferente da matemática de nível superio
 
 ![](https://i.redd.it/44ow70ey1ngy.gif)
 
-`**O melhor preditor de sucesso em Cálculo é acertar muitos exercícios do livro**. `
-Um período de estudos na faculdade leva facilmente 2h, 3h, 4h seguidas... 
+**O melhor preditor de sucesso em Cálculo é acertar muitos exercícios do livro**. 
+FAÇA os exercícios do livro. Se errou, TENTA DE NOVO. Se não entendeu, VAI NA MONITORIA.
+Nesse começo, a sua turma toda tem um conhecimento de matemática muito parecido. E mesmo assim, a cada semestre, pelo menos metade reprova Cálculo 1... pense sobre isso
