@@ -1,3 +1,12 @@
+### Qual a matéria mais difícil do primeiro semestre?
+A que você se dedicar menos.
+
+É sério. Quem se dedicou a Cálculo, mas deixou GAAL de lado teve problema. Quem fez o oposto, teve o problema oposto.
+
+PDS1, Cálculo 1 e GAAL têm altos índices de reprovação. Gaste a maior parte da sua energia nelas.
+
+***
+
 ### Sempre fui boa/bom em matemática. Não vou ter problemas com Cálculo ou GAAL, certo?
 Depende.
 
@@ -23,9 +32,3 @@ Melhor não vacilar. Presta atenção nas aulas e faça os laboratórios.
 
 ***
 
-### Qual a matéria mais difícil do primeiro semestre?
-A que você se dedicar menos.
-
-PDS1, Cálculo 1 e GAAL têm altos índices de reprovação. Gaste a maior parte da sua energia nelas.
-
-***
