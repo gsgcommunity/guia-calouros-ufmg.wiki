@@ -24,7 +24,9 @@ Já **iniciação cientifica**, você pode começar a buscar logo quando iniciar
 Em suma, a escolha de buscar um estágio ou uma iniciação científica sempre vai vir com aquele "depende". Confere aqui as opiniões de algumas alunas do DCC que já tiveram experiência nos dois caminhos. 
 
 ```
- Se você possui a necessidade de se sustentar, a busca por um estágio vai lhe trazer mais benefícios financeiros. O que uma bolsa de iniciação científica, que é apenas um auxilio estudantil, pode não ser suficiente pra você.
+Se você possui a necessidade de se sustentar, a busca por um estágio
+vai lhe trazer mais benefícios financeiros. O que uma bolsa de iniciação
+científica, que é apenas um auxilio estudantil, pode não ser suficiente pra você.
 ```
 
 
