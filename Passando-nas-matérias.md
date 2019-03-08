@@ -14,7 +14,7 @@ Nesse começo, a sua turma toda tem um conhecimento de matemática muito parecid
 
 ***
 
-### Eu já sei programar. Não vou ter dificuldade nessas disciplinas, né?
+### Eu já sei programar. Não vou ter dificuldade nas disciplinas de programação, né?
 Depende.
 
 A maioria das pessoas que entra sabendo programar, nunca estudou ponteiros, structs ou manipulação de arquivos. E isso é matéria da segunda metade de PDS1. Então são baixas as chances de você já ter estudado o conteúdo de PDS2, Estruturas de Dados ou Algoritmos, por exemplo.
