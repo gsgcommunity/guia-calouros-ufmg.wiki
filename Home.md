@@ -1,6 +1,6 @@
 ## Bem Vindo ao Guia de Sobrevivência no ICEx, UFMG
 
-Parabéns por fazer parte de uma das mais prestigiadas instituições de nível superior em Computação!
+Parabéns por fazer parte de uma das mais prestigiadas instituições de nível superior !
 
 
 ### O ensino médio me preparou para a vida acadêmica?
