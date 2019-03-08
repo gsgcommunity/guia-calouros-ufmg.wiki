@@ -1,9 +1,8 @@
 ### Quanto tempo eu deveria estudar por dia?
 
-As veteranas e veteranos relatam períodos 2h a 4h por dia como um bom tanto. 
+Para disciplinas de matemática e programação, as veteranas e veteranos relatam períodos 2h a 4h por dia como um bom tanto (para estudar todas, e não 2h por dia por disciplina) 
 
-Não estamos falando de estudar pra prova, apenas. Estamos falando de estudar pra ser uma pessoa de sucesso.
-Agora, se for estudar só pra passar, depende da matéria e do quanto você entendendo ela.
+Não estamos falando de estudar pra prova, apenas. Estamos falando de estudar pra ser uma pessoa com sólido conhecmento técnico. Agora, se for estudar só pra passar, depende da matéria e do quanto você entendendo ela.
 
 ***
 
