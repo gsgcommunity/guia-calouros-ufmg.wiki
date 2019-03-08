@@ -32,3 +32,5 @@ Melhor não vacilar. Presta atenção nas aulas e faça os laboratórios.
 
 ***
 
+### Resumindo:
+#### Não confie no quanto você sabe. Confie na sua capacidade de aprender coisas difíceis muito rápido
