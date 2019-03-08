@@ -13,3 +13,6 @@ As veteranas e veteranos relatam períodos 2h a 4h por dia como um bom tanto (pa
 
 ### Se eu anotar tudo, não ouço a aula, se eu só ouvir a aula e não anotar, não lembro nada depois. O que eu faço?
 Tudo o que é passado em aula, existe na internet.
+
+
+Isso é um teste de commit na master
