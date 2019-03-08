@@ -1,6 +1,6 @@
 ## Acadêmia ou Mercado? Quais os benefícios de fazer uma iniciação científica e quais os benefícios de fazer um estágio?
 
-Os questionamentos que rodeiam o jovem calouro que não sabe ainda qual caminho escolher, perseguem também os veteranos. Então para conseguir te ajudar nesse quesito, fizemos uma série de tópicos, com opiniões coletadas de estudantes que vagaram pela acadêmia (Iniciação Científica) e pelo mercado (Estágio fora do campus) e o que elas tem a dizer. 
+Os questionamentos que rodeiam a mente do jovem calouro que não sabe ainda qual caminho escolher, perseguem também os veteranos. Então para conseguir te ajudar nesse quesito, fizemos uma série de tópicos, com opiniões coletadas de estudantes que vagaram pela acadêmia (Iniciação Científica) e pelo mercado (Estágio fora do campus) e o que elas tem a dizer. 
 
 ***
 
@@ -18,4 +18,13 @@ Já **iniciação cientifica**, você pode começar a buscar logo quando iniciar
 - Quando você está cursando o primeiro período, e não possui experiências com nenhuma área, apenas aquele vago interesse em alguma disciplina legal, _pode ser_ mais difícil que um professor te aceite como orientando. Na maioria dos casos, o professor(a) vai querer saber o motivo do interesse na área de pesquisa dele(a), e como está sendo o seu desempenho nas disciplinas já cursadas e em curso, que podem ou não se relacionar com a área de pesquisa. No primeiro semestre, se você não for aquele aluno de transferência ou já com outra graduação e experiências na bagagem, você não terá um histórico e nada com o qual se comparar/avaliar, e isso pode resultar em um "volta no semestre que vem" do professor. O que não é algo ruim. É pro seu próprio crescimento. 
 - Se você já está naquele segundo período, e teve aulas que te deixaram super empolgados e com interesse no respectivo assunto, esse pode ser o momento para enviar aquele email ou ir fazer um plantão na porta da sala do professor pra saber se ele tem uma vaguinha pra mais um orientando (_Você!!!_). 
 - Se você curte uma área/assunto (por exemplo: jogos), que não foi abordado em nenhuma disciplina ainda, mas mesmo assim você tem aquela vontade em aprender, estudar e fazer pesquisa no assunto, você pode também procurar um professor(a) e explicitar sua vontade. Aí vem o famoso "depende" atacando novamente. O professor pode ser simpático o suficiente pra te aceitar e te orientar pra você começar a aprender do zero sobre o assunto, ou ele pode pedir que você curse uma disciplina relacionada para avaliar seu desempenho, lhe dando aquela oportunidade de auto descoberta também, pra saber se você gosta ou não, e se é isso mesmo que você quer. 
+
+*** 
+
+Em suma, a escolha de buscar um estágio ou uma iniciação científica sempre vai vir com aquele "depende". Confere aqui as opiniões de algumas alunas do DCC que já tiveram experiência nos dois caminhos. 
+
+```
+ Se você possui a necessidade de se sustentar, a busca por um estágio vai lhe trazer mais benefícios financeiros. O que uma bolsa de iniciação científica, que é apenas um auxilio estudantil, pode não ser suficiente pra você.
+```
+
 
