@@ -12,6 +12,14 @@ A matemática da ensino médio é bem diferente da matemática de nível superio
 
 Nesse começo, a sua turma toda tem um conhecimento de matemática muito parecido. E mesmo assim, a cada semestre, pelo menos metade reprova Cálculo 1... pense sobre isso
 
+***
+
+### Eu já sei programar. Não vou ter dificuldade nessas disciplinas, né?
+Depende.
+
+A maioria das pessoas que entra sabendo programar, nunca estudou ponteiros, structs ou manipulação de arquivos. E isso é matéria da segunda metade de PDS1. Então são baixas as chances de você já ter estudado o conteúdo de PDS2, Estruturas de Dados ou Algoritmos, por exemplo.
+
+Melhor não vacilar. Presta atenção nas aulas e faça os laboratórios.
 
 ***
 
