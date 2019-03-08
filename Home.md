@@ -13,6 +13,7 @@ Vá na opção "issue" e escreva sua pergunta. Nós faremos de tudo pra te respo
 
 
 
-Girl Support Girl
-Um coletivo de garotas estudante de Computação que tem o objetivo de tornar a computação cada vez mais acessível para todas as pessoas
+Girls Support Girls: É um coletivo de garotas estudantes do Departamento de Ciência da Computação (Matemática Computacional, Sistemas de Informação e Ciência da Computação) que tem o objetivo de tornar a computação cada vez mais acessível para todas as pessoas. Incentivando e dando suporte principalmente as garotas estudantes na área STEM (Science, technology, engineering, and mathematics). 
+
+
 Instituto de Ciências Exatas - UFMG
