@@ -15,7 +15,7 @@ A matemática da ensino médio é bem diferente da matemática de nível superio
 
 ![](https://i.redd.it/44ow70ey1ngy.gif)
 
-**O melhor preditor de sucesso em Cálculo é acertar muitos exercícios do livro**. 
+**O melhor preditor de sucesso em Cálculo é acertar muitos exercícios do livro**. Às vezes mais de uma vez, em dias diferentes.
 
 **ASSISTA VÍDEO-AULAS**, **FAÇA** os exercícios do livro. Se errou, estuda mais o tópico e **TENTA DE NOVO**. Se não entendeu, **VAI NA MONITORIA**.
 
