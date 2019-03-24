@@ -1,4 +1,4 @@
-### Formação Livre
+## Formação Livre
 
 Na formação livre você monta um lista com as disciplinas que pretende cursar como obrigatórias ou eletivas, geralmente é super recomendado fazer isso com um professor para te orientar. Apresenta essa listinha para o pessoal da secretária e _Done_, essas disciplinas ficam no seu percurso de curso!
 
@@ -9,7 +9,7 @@ Algumas observações (experiência pessoal):
 
 ***
 
-### Eletivas 
+## Eletivas 
 Comentei já ali encima que as disciplinas no Icex, mesmo que apareçam como eletivas para você, no acerto com fé você consegue a vaga e aí tá tudo lindo.
 Problema começa quando você vai explorar novos territórios. Em prédios fora do Icex, eles claramente não se importam com sua existência e 90% dos prédios não abrem vagas para eletivas. Vou colocar dois exemplos:
 
@@ -17,12 +17,12 @@ Problema começa quando você vai explorar novos territórios. Em prédios fora 
 
 * Quando é mais de fora, exemplo ICB, você que quer, por exemplo, matricular Bioquímica porque sua orientadora da Bioinformática te recomenda fazer, você precisa perseverar. Começa assim:
 
- #  Espera o acerto de matrícula se aproximar.
+ ###  Espera o acerto de matrícula se aproximar.
  
-# Corre na secretária responsável pela disciplina que você quer, e fala assim: _Abre vaga pra mim que eu sou 10 e preciso muito cursar_, eles não vão acreditar muito em você e também não vale a pena contar sua história de vida, ele abre a vaga e você sai correndo!
+### Corre na secretária responsável pela disciplina que você quer, e fala assim: _Abre vaga pra mim que eu sou 10 e preciso muito cursar_, eles não vão acreditar muito em você e também não vale a pena contar sua história de vida, ele abre a vaga e você sai correndo!
 **QUANDO A VAGA DE ELETIVA É ABERTA ELA É ABERTA PARA TODA UFMG, SIM TODA A UFMG PODE JOGAR UM ALUNINHO NA SUA VAGA, ENTÃO POR ISSO VOCÊ CORRE**
  
-# Correu? Toma um ar, abre um sorriso no rosto e fala pra sua secretária aquele bom dia e me matrícula na disciplina do código TWRFMGN.**Não se esqueça do código pelo amor de Deus pra não correr risco de levar má resposta**
+### Correu? Toma um ar, abre um sorriso no rosto e fala pra sua secretária aquele bom dia e me matrícula na disciplina do código TWRFMGN.**Não se esqueça do código pelo amor de Deus pra não correr risco de levar má resposta**
 
 Se quiser muitas disciplinas fora do icex colega, vai ser isso todo semestre mas vale apena se é isso que você quer e juro, vale a pena a cara de surpresa do povo quando você fala seu curso. 
 
