@@ -7,7 +7,9 @@ Algumas observações (experiência pessoal):
 
 * **Foco total**: Se você busca disciplinas em outro prédio sem ser o lindinho e vintage Icex (acredito que nele também pode acontecer), só apresentar essa disciplina **NÃO TE GARANTE A VAGA**. Geralmente as turmas são abertas para cursos específicos e a galera meio que esquece das pessoas que buscam essa eletiva, mas no acerto de matrícula pede pra te abrirem vaga.
 
+
 ***
+![](https://gph.is/2PUDOdv)
 
 ## Eletivas 
 Comentei já ali encima que as disciplinas no Icex, mesmo que apareçam como eletivas para você, no acerto com fé você consegue a vaga e aí tá tudo lindo.
