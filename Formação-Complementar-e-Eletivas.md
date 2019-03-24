@@ -8,7 +8,7 @@ Algumas observações (experiência pessoal):
 
 ***
 
-###Eletivas 
+### Eletivas 
 Comentei já ali encima que as disciplinas no Icex, mesmo que apareçam como eletivas para você, no acerto com fé você consegue a vaga e aí tá tudo lindo.
 Problema começa quando você vai explorar novos territórios. Em prédios fora do Icex, eles claramente não se importam com sua existência e 90% dos prédios não abrem vagas para eletivas. Vou colocar dois exemplos:
 
