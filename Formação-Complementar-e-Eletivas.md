@@ -16,10 +16,13 @@ Problema começa quando você vai explorar novos territórios. Em prédios fora 
 * Na letras eles abrem muuuuuuita vaga de eletiva nas disciplinas de línguas: inglês, espanhol, alemão, latim, grego, italiano e francês, porque eles querem muito que a pessoa aluna da UFMG se junte a eles. No site eles deixam uma listinha das disciplinas que você precisa cursar para conseguir formação livre naquele idioma!!!! Geralmente a lista engloba todas as disciplinas básicas da língua e algumas de literatura, conversação e até cultura.
 
 * Quando é mais de fora, exemplo ICB, você que quer, por exemplo, matricular Bioquímica porque sua orientadora da Bioinformática te recomenda fazer, você precisa perseverar. Começa assim:
- ##  Espera o acerto de matrícula se aproximar.
- ## Corre na secretária responsável pela disciplina que você quer, e fala assim: _Abre vaga pra mim que eu sou 10 e preciso muito cursar_, eles não vão acreditar muito em você e também não vale a pena contar sua história de vida, ele abre a vaga e você sai correndo!
+
+ #  Espera o acerto de matrícula se aproximar.
+ 
+# Corre na secretária responsável pela disciplina que você quer, e fala assim: _Abre vaga pra mim que eu sou 10 e preciso muito cursar_, eles não vão acreditar muito em você e também não vale a pena contar sua história de vida, ele abre a vaga e você sai correndo!
 **QUANDO A VAGA DE ELETIVA É ABERTA ELA É ABERTA PARA TODA UFMG, SIM TODA A UFMG PODE JOGAR UM ALUNINHO NA SUA VAGA, ENTÃO POR ISSO VOCÊ CORRE**
- ## Correu? Toma um ar, abre um sorriso no rosto e fala pra sua secretária aquele bom dia e me matrícula na disciplina do código TWRFMGN.**Não se esqueça do código pelo amor de Deus pra não correr risco de levar má resposta**
+ 
+# Correu? Toma um ar, abre um sorriso no rosto e fala pra sua secretária aquele bom dia e me matrícula na disciplina do código TWRFMGN.**Não se esqueça do código pelo amor de Deus pra não correr risco de levar má resposta**
 
 Se quiser muitas disciplinas fora do icex colega, vai ser isso todo semestre mas vale apena se é isso que você quer e juro, vale a pena a cara de surpresa do povo quando você fala seu curso. 
 
