@@ -9,7 +9,7 @@ Algumas observações (experiência pessoal):
 
 
 ***
-![](https://gph.is/2PUDOdv)
+![](https://media.giphy.com/media/TDuXDprwiZU7xzx5wd/giphy.gif)
 
 ## Eletivas 
 Comentei já ali encima que as disciplinas no Icex, mesmo que apareçam como eletivas para você, no acerto com fé você consegue a vaga e aí tá tudo lindo.
