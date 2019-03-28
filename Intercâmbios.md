@@ -1,0 +1,3 @@
+- Meios de ingressar em um intercâmbio durante a graduação;
+- Universidades e Projetos parceiros com a UFMG; 
+- Minas Mundi. 
